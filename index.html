@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afeem Spa & Salon | Royal Heritage Luxury Lounge Jodhpur</title>
+    
+    <!-- Icons & Premium Royal Typography -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --royal-emerald: #071a13;      /* Deep Matte Imperial Emerald */
+            --royal-gold: #dfb76c;         /* Antique Burnished Liquid Gold */
+            --gold-glow: rgba(223, 183, 108, 0.15);
+            --ivory-pure: #f9f6f0;         /* Soft Ultra-Luxe Warm White */
+            --ivory-dim: #cbc2b2;          /* Muted Antique Linen Gray */
+            --velvet-card: #0c241c;        /* Elevated Emerald Cushion Tone */
+        }
+
+        /* STRICT STRUCTURAL RESET */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            background-color: var(--royal-emerald);
+            color: var(--ivory-pure);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, .brand-logo {
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 0.5px;
+        }
+
+        /* SMOOTH SCROLL REVEAL ENGINE */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 1s cubic-bezier(0.215, 0.610, 0.355, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* HEADER & NAVIGATION (ZERO CLIPPING DESIGN) */
+        header {
+            position: fixed;
+            top: 0; left: 0; width: 100%;
+            padding: 25px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(7, 26, 19, 0.92);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            z-index: 1000;
+            border-bottom: 1px solid rgba(223, 183, 108, 0.1);
+        }
+
+        .brand-logo {
+            text-decoration: none;
+            color: var(--ivory-pure);
+            font-size: clamp(1.3rem, 2.5vw, 1.7rem);
+            font-weight: 700;
+            text-transform: uppercase;
+            display: flex;
+            flex-direction: column;
+            line-height: 1.1;
+        }
+        .brand-logo span {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 0.65rem;
+            color: var(--royal-gold);
+            letter-spacing: 5px;
+            margin-top: 5px;
+            font-weight: 400;
+            font-style: italic;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: clamp(25px, 4vw, 50px);
+        }
+        .nav-links a {
+            color: var(--ivory-dim);
+            text-decoration: none;
+            font-size: 0.8rem;
+            font-weight: 500;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: color 0.3s ease;
+        }
+        .nav-links a:hover {
+            color: var(--royal-gold);
+        }
+
+        /* REFINED HERITAGE GOLD BUTTONS */
+        .btn-royal-gold {
+            padding: 15px 35px;
+            background: transparent;
+            color: var(--royal-gold);
+            border: 1px solid var(--royal-gold);
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 0.95rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+        }
+        .btn-royal-gold:hover {
+            background: var(--royal-gold);
+            color: var(--royal-emerald);
+            box-shadow: 0 10px 25px var(--gold-glow);
+            transform: translateY(-2px);
+        }
+
+        /* CINEMATIC BALANCED HERO CANVAS */
+        .hero-arena {
+            height: 100vh;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            padding: 0 10%;
+            position: relative;
+            background: linear-gradient(90deg, rgba(7, 26, 19, 0.96) 40%, rgba(7, 26, 19, 0.5) 100%), 
+                        url('https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=1920&auto=format&fit=crop') no-repeat center center/cover;
+        }
+
+        .hero-content {
+            max-width: 750px;
+            width: 100%;
+        }
+        .hero-subtitle {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(1.1rem, 2vw, 1.4rem);
+            font-style: italic;
+            color: var(--royal-gold);
+            margin-bottom: 20px;
+            display: block;
+        }
+        .hero-content h1 {
+            font-size: clamp(2.6rem, 5vw, 4.4rem);
+            line-height: 1.15;
+            margin-bottom: 30px;
+            font-weight: 500;
+            color: var(--ivory-pure);
+        }
+        .hero-content h1 span {
+            font-style: italic;
+            color: var(--royal-gold);
+            font-family: 'Cormorant Garamond', serif;
+            display: block;
+        }
+        .hero-content p {
+            font-size: clamp(1rem, 1.2vw, 1.2rem);
+            color: var(--ivory-dim);
+            line-height: 1.8;
+            margin-bottom: 45px;
+            font-weight: 300;
+        }
+
+        /* REFINED SECTION CONFIGURATIONS */
+        .section-container {
+            padding: 140px 10%;
+            max-width: 1400px;
+            margin: 0 auto;
+            width: 100%;
+        }
+        .section-header {
+            margin-bottom: 90px;
+            text-align: center;
+        }
+        .section-header span {
+            font-family: 'Cormorant Garamond', serif;
+            color: var(--royal-gold);
+            font-size: 1.2rem;
+            font-style: italic;
+            display: block;
+            margin-bottom: 12px;
+        }
+        .section-header h2 {
+            font-size: clamp(2rem, 3.5vw, 3rem);
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--ivory-pure);
+        }
+
+        /* MATTE EDITORIAL SERVICE SECTIONS (GRID WITH ABSOLUTE MARGIN CONTROLS) */
+        .services-layout-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+            width: 100%;
+        }
+        .service-heritage-card {
+            background: var(--velvet-card);
+            border: 1px solid rgba(223, 183, 108, 0.1);
+            padding: 40px 35px;
+            transition: all 0.4s ease;
+        }
+        .service-heritage-card:hover {
+            border-color: var(--royal-gold);
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+        }
+        
+        .card-visual-wrapper {
+            width: 100%;
+            height: 280px;
+            overflow: hidden;
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--royal-gold);
+        }
+        .card-visual-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.8s ease;
+        }
+        .service-heritage-card:hover .card-visual-wrapper img {
+            transform: scale(1.05);
+        }
+
+        .service-heritage-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            font-weight: 500;
+            color: var(--royal-gold);
+        }
+        .service-heritage-card p {
+            color: var(--ivory-dim);
+            line-height: 1.75;
+            font-size: 0.95rem;
+            font-weight: 300;
+        }
+
+        /* HIGH-TRUST PRESTIGE COUNTER (1,006 REVIEWS INSULATION) */
+        .prestige-bar {
+            background: var(--velvet-card);
+            border-top: 1px solid var(--royal-gold);
+            border-bottom: 1px solid var(--royal-gold);
+            padding: 60px 80px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+        .prestige-left h3 {
+            font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+            margin-bottom: 15px;
+            font-weight: 500;
+            color: var(--ivory-pure);
+        }
+        .prestige-left p {
+            color: var(--ivory-dim);
+            font-size: 1rem;
+            max-width: 700px;
+            line-height: 1.7;
+            font-weight: 300;
+        }
+        
+        .prestige-score-hub {
+            text-align: right;
+            border-left: 1px solid rgba(223, 183, 108, 0.3);
+            padding-left: 50px;
+        }
+        .score-number {
+            font-size: clamp(3.8rem, 6vw, 4.8rem);
+            font-family: 'Playfair Display', serif;
+            color: var(--royal-gold);
+            line-height: 1;
+            font-weight: 700;
+        }
+        .stars-gold {
+            color: var(--royal-gold);
+            font-size: 1rem;
+            margin: 10px 0 8px;
+            letter-spacing: 2px;
+        }
+        .reviews-count {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--ivory-pure);
+            font-weight: 500;
+        }
+
+        /* LOOKBOOK DECK SECTIONS */
+        .lookbook-double-deck {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+            width: 100%;
+        }
+        .lookbook-frame {
+            height: 550px;
+            overflow: hidden;
+            position: relative;
+            border: 1px solid rgba(223, 183, 108, 0.1);
+        }
+        .lookbook-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 1.5s cubic-bezier(0.15, 1, 0.3, 1);
+        }
+        .lookbook-frame:hover img {
+            transform: scale(1.04);
+        }
+        .lookbook-caption {
+            position: absolute;
+            bottom: 0; left: 0; width: 100%;
+            background: linear-gradient(180deg, transparent 0%, rgba(7, 26, 19, 0.95) 100%);
+            padding: 40px;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            color: var(--royal-gold);
+        }
+
+        /* MATTE TERMINAL CONTACT DESK (FIXED BORDERS TO PREVENT OVERLAPPING) */
+        .heritage-desk-panel {
+            background: var(--velvet-card);
+            border: 1px solid rgba(223, 183, 108, 0.2);
+            padding: 70px;
+            width: 100%;
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 70px;
+        }
+        .desk-info-pane h3 {
+            font-size: 2rem;
+            margin-bottom: 45px;
+            font-weight: 500;
+            color: var(--ivory-pure);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .contact-node-row {
+            display: flex;
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+        .contact-node-row i {
+            font-size: 1.3rem;
+            color: var(--royal-gold);
+            margin-top: 5px;
+        }
+        .contact-node-row b {
+            display: block;
+            font-size: 0.95rem;
+            margin-bottom: 8px;
+            color: var(--royal-gold);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            font-family: 'Playfair Display', serif;
+        }
+        .contact-node-row p {
+            color: var(--ivory-dim);
+            line-height: 1.75;
+            font-size: 1rem;
+            font-weight: 300;
+        }
+
+        .action-button-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+            justify-content: center;
+        }
+        .btn-stack-royal {
+            padding: 20px;
+            text-align: center;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.85rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .btn-stack-royal-phone {
+            background: transparent;
+            border: 1px solid var(--ivory-pure);
+            color: var(--ivory-pure);
+        }
+        .btn-stack-royal-phone:hover {
+            background: var(--ivory-pure);
+            color: var(--royal-emerald);
+        }
+        .btn-stack-royal-wa {
+            background: var(--royal-gold);
+            color: var(--royal-emerald);
+            border: none;
+        }
+        .btn-stack-royal-wa:hover {
+            box-shadow: 0 15px 30px var(--gold-glow);
+            transform: translateY(-2px);
+        }
+
+        /* ELEGANT MINIMALIST FOOTER */
+        footer {
+            background: #040f0b;
+            padding: 50px 8%;
+            text-align: center;
+            font-size: 0.75rem;
+            color: #63736d;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            border-top: 1px solid rgba(223, 183, 108, 0.1);
+        }
+
+        /* NAVIGATION HAMBURGER DRAWER */
+        .nav-hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 6px;
+            cursor: pointer;
+        }
+        .nav-hamburger span {
+            width: 26px;
+            height: 2px;
+            background-color: var(--royal-gold);
+            transition: 0.3s;
+        }
+
+        .mobile-drawer-panel {
+            position: fixed;
+            top: 0; right: -100%; width: 100%; height: 100vh;
+            background: var(--royal-emerald);
+            z-index: 998;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+            transition: 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .mobile-drawer-panel.active { right: 0; }
+        .mobile-drawer-panel a {
+            color: var(--ivory-pure);
+            text-decoration: none;
+            font-size: 2.2rem;
+            font-family: 'Playfair Display', serif;
+        }
+        .mobile-drawer-panel a:hover { color: var(--royal-gold); }
+
+        .nav-hamburger.open span:nth-child(1) { transform: rotate(45deg) translate(6px, 6px); }
+        .nav-hamburger.open span:nth-child(2) { opacity: 0; }
+        .nav-hamburger.open span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
+        /* ==================================================
+           STRICT MOBILE INSULATION SYSTEM (ZERO OVERLAP)
+           ================================================== */
+        @media (max-width: 1200px) {
+            .services-layout-grid { grid-template-columns: repeat(2, 1fr); gap: 30px; }
+        }
+
+        @media (max-width: 950px) {
+            .hero-arena {
+                background: linear-gradient(180deg, rgba(7, 26, 19, 0.92) 50%, rgba(7, 26, 19, 0.98) 100%), 
+                            url('https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=800&auto=format&fit=crop') no-repeat center center/cover;
+                text-align: center;
+                padding: 0 6%;
+            }
+            .hero-content { margin: 0 auto; }
+            
+            .prestige-bar { flex-direction: column; text-align: center; gap: 40px; padding: 40px 30px; }
+            .prestige-score-hub { border-left: none; padding-left: 0; }
+            
+            .lookbook-double-deck { grid-template-columns: 1fr; }
+            .lookbook-frame { height: 420px; }
+            
+            .heritage-desk-panel { grid-template-columns: 1fr; padding: 45px 30px; gap: 45px; }
+        }
+
+        @media (max-width: 768px) {
+            header { padding: 20px 6%; }
+            .nav-links, .nav-btn-wrapper { display: none; }
+            .nav-hamburger { display: flex; }
+
+            .section-container { padding: 90px 6%; }
+            .services-layout-grid { grid-template-columns: 1fr; }
+
+            /* Fixed Bottom Mobile Bar with Balanced Anchors */
+            .mobile-fixed-dock {
+                position: fixed;
+                bottom: 0; left: 0; width: 100%;
+                background: #05140f;
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                z-index: 999;
+                border-top: 1px solid rgba(223, 183, 108, 0.3);
+            }
+            .mobile-fixed-dock a {
+                padding: 18px;
+                text-align: center;
+                text-decoration: none;
+                color: var(--ivory-pure);
+                font-weight: 600;
+                font-size: 0.8rem;
+                letter-spacing: 1.5px;
+                text-transform: uppercase;
+            }
+            .mobile-fixed-dock .dock-call { background: #092119; color: var(--royal-gold); }
+            .mobile-fixed-dock .dock-wa { background: var(--royal-gold); color: var(--royal-emerald); }
+
+            body { padding-bottom: 60px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Balanced Heritage Navigation Bar -->
+    <header>
+        <a href="#" class="brand-logo">
+            AFEEM
+            <span>Spa & Salon</span>
+        </a>
+        
+        <div class="nav-links">
+            <a href="#rituals">Rituals</a>
+            <a href="#prestige">Prestige</a>
+            <a href="#lookbook">Lookbook</a>
+            <a href="#coordinates">Coordinates</a>
+        </div>
+
+        <div class="nav-btn-wrapper">
+            <a href="tel:06378986584" class="btn-royal-gold">Reserve Salon Desk</a>
+        </div>
+
+        <div class="nav-hamburger" id="hamburger-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer Overlay -->
+    <div class="mobile-drawer-panel" id="mobile-drawer">
+        <a href="#rituals" class="drawer-node">Rituals</a>
+        <a href="#prestige" class="drawer-node">Prestige</a>
+        <a href="#lookbook" class="drawer-node">Lookbook</a>
+        <a href="#coordinates" class="drawer-node">Coordinates</a>
+    </div>
+
+    <!-- Heritage Cinematic Hero Space -->
+    <section class="hero-arena">
+        <div class="hero-content">
+            <span class="hero-subtitle">The Sovereign Landmark of Luxury</span>
+            <h1>A Grand Sanctuary Engineered For <span>Pure Perfection.</span></h1>
+            <p>Step inside Jodhpur’s elite, award-winning styling lounge. Crafted entirely for those who refuse to compromise on visual harmony, absolute hygiene, and royal execution standards.</p>
+            <a href="https://wa.me/916378986584?text=Hello%20Afeem%20Spa%20%26%20Salon!%20I%20would%20like%20to%20schedule%20a%20premium%20styling%20session." target="_blank" class="btn-royal-gold" style="background: var(--royal-gold); color: var(--royal-emerald);">
+                <i class="fab fa-whatsapp"></i> Reserve Luxury Slot
+            </a>
+        </div>
+    </section>
+
+    <!-- Balanced Structural Grid Services Section -->
+    <section id="rituals" class="section-container reveal">
+        <div class="section-header">
+            <span>Our Bespoke Catalog</span>
+            <h2>The Royal Rituals</h2>
+        </div>
+
+        <div class="services-layout-grid">
+            <!-- Service Node 1 -->
+            <div class="service-heritage-card">
+                <div class="card-visual-wrapper">
+                    <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=600&auto=format&fit=crop" alt="Couture Hair Architecture">
+                </div>
+                <h3>Couture Hair Architecture</h3>
+                <p>Masterful artistic precision trimming, bespoke deep global color alterations, and premier structural damage repair therapies executed by elite designers.</p>
+            </div>
+            <!-- Service Node 2 -->
+            <div class="service-heritage-card">
+                <div class="card-visual-wrapper">
+                    <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?q=80&w=600&auto=format&fit=crop" alt="High-Fashion Cosmetic Artistry">
+                </div>
+                <h3>High-Fashion Aesthetics</h3>
+                <p>Flawless high-definition bridal makeovers, red-carpet cinematic aesthetics, and immaculate visage balancing designed for landmark moments.</p>
+            </div>
+            <!-- Service Node 3 -->
+            <div class="service-heritage-card">
+                <div class="card-visual-wrapper">
+                    <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?q=80&w=600&auto=format&fit=crop" alt="Regal Hydro Skin Restorations">
+                </div>
+                <h3>Regal Skin Restorations</h3>
+                <p>Intensive advanced facial wellness treatments, cellular revitalization matrices, and luxury body polish therapies inside a highly sanitized spa setting.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- REPUTATION TRADEMARK BLOCK (1,006 REVIEWS PROTECTED WITH NO SIDE BLEED) -->
+    <section id="prestige" class="section-container reveal" style="padding-top: 0;">
+        <div class="prestige-bar">
+            <div class="prestige-left">
+                <h3>A Legacy Carved in Absolute Trust</h3>
+                <p>Validated rigorously by a stellar benchmark rating of 4.7 Stars from over 1,006+ authenticated patrons on Google, Afeem Spa & Salon stands unmatched as Jodhpur's crown destination for premium wellness architecture.</p>
+            </div>
+            <div class="prestige-score-hub">
+                <div class="score-number">4.7</div>
+                <div class="stars-gold">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                </div>
+                <div class="reviews-count">1,006 Google Reviews</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lookbook High Definition Editorial Section -->
+    <section id="lookbook" class="section-container reveal">
+        <div class="section-header">
+            <span>The Visual Archive</span>
+            <h2>The Lookbook Look</h2>
+        </div>
+
+        <div class="lookbook-double-deck">
+            <div class="lookbook-frame">
+                <img src="https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?q=80&w=800&auto=format&fit=crop" alt="Premium Interior Experience">
+                <div class="lookbook-caption">The Imperial Lounge</div>
+            </div>
+            <div class="lookbook-frame">
+                <img src="https://images.unsplash.com/photo-1605497746444-ac9dbd5388a8?q=80&w=800&auto=format&fit=crop" alt="Exquisite Hair Finishes">
+                <div class="lookbook-caption">Sovereign Precision</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BALANCED COORDINATES PANEL (NO MAP OVERLAPPING ISSUES) -->
+    <section id="coordinates" class="section-container reveal">
+        <div class="heritage-desk-panel">
+            
+            <div class="desk-info-pane">
+                <h3>The Grand Atelier</h3>
+                
+                <div class="contact-node-row">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>
+                        <b>Salon Coordinates</b>
+                        Circuit House Rd, opposite LIC,<br>
+                        near Petrol pumps, Hanwant Nagar,<br>
+                        Ratanada, Jodhpur, Rajasthan 342001
+                    </p>
+                </div>
+
+                <div class="contact-node-row">
+                    <i class="far fa-clock"></i>
+                    <p>
+                        <b>Salon Hours</b>
+                        Monday — Sunday: 09:30 AM — 08:30 PM
+                    </p>
+                </div>
+            </div>
+
+            <div class="action-button-stack">
+                <div class="contact-node-row" style="margin-bottom: 5px;">
+                    <i class="fas fa-phone-alt"></i>
+                    <p>
+                        <b>Concierge Desk Line</b>
+                        +91 63789 86584
+                    </p>
+                </div>
+                <a href="tel:06378986584" class="btn-stack-royal btn-stack-royal-phone"><i class="fas fa-phone-alt"></i> Connect Concierge</a>
+                <a href="https://wa.me/916378986584?text=Hello%20Afeem%20Spa%20%26%20Salon!%20I%20would%20like%20to%20schedule%20a%20premium%20styling%20session." target="_blank" class="btn-stack-royal btn-stack-royal-wa"><i class="fab fa-whatsapp"></i> Chat On WhatsApp</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Mobile Fixed Action Strip -->
+    <div class="mobile-fixed-dock">
+        <a href="tel:06378986584" class="dock-call"><i class="fas fa-phone-alt"></i> Call Now</a>
+        <a href="https://wa.me/916378986584?text=Hello%20Afeem%20Spa%20%26%20Salon!%20I%20would%20like%20to%20schedule%20a%20premium%20styling%20session." target="_blank" class="dock-wa"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+    </div>
+
+    <!-- Solid Brand Footer -->
+    <footer>
+        <p>&copy; 2026 Afeem Spa & Salon. All Luxury Rights Reserved. Built with Regal Insulation Layout.</p>
+    </footer>
+
+    <!-- Pure JavaScript Engine for Animations and Mobile Drawer -->
+    <script>
+        const hamburgerBtn = document.getElementById('hamburger-btn');
+        const mobileDrawer = document.getElementById('mobile-drawer');
+        const drawerNodes = document.querySelectorAll('.drawer-node');
+
+        hamburgerBtn.addEventListener('click', () => {
+            hamburgerBtn.classList.toggle('open');
+            mobileDrawer.classList.toggle('active');
+        });
+
+        drawerNodes.forEach(node => {
+            node.addEventListener('click', () => {
+                hamburgerBtn.classList.remove('open');
+                mobileDrawer.classList.remove('active');
+            });
+        });
+
+        window.addEventListener('scroll', handleRevealAnimations);
+
+        function handleRevealAnimations() {
+            const targets = document.querySelectorAll('.reveal');
+            const windowHeight = window.innerHeight;
+            const threshold = 60;
+
+            targets.forEach(target => {
+                const topLocation = target.getBoundingClientRect().top;
+                if (topLocation < windowHeight - threshold) {
+                    target.classList.add('active');
+                }
+            });
+        }
+        // Run once on load
+        document.addEventListener("DOMContentLoaded", handleRevealAnimations);
+    </script>
+</body>
+</html>
